@@ -62,6 +62,7 @@ npm run preview
 ---
 
 ## How it works
+project link:->https://68b48a05dc9050f0d68559a5--keen-lollipop-4d91c3.netlify.app/
 1. User uploads a file (drag-drop or file dialog).  
 2. File type detection:  
    - **PDF** → `utils/pdfParser.js` extracts text with **pdf.js**.  
